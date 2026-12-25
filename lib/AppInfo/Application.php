@@ -17,6 +17,12 @@ class Application extends App implements IBootstrap {
 	}
 
 	public function register(IRegistrationContext $context): void {
+		$context->registerNavigationEntry([
+			'id' => 'mud',
+			'name' => 'Mud',
+			'route' => 'mud.page.index',
+			'order' => 10,
+		]);
 	}
 
 	public function boot(IBootContext $context): void {
