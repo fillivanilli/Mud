@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps.xsd">
+    <id>mud</id>
+    <name>Mud</name>
+    <summary>Gemeinsame Notizen</summary>
+    <description>Notizen erstellen, mit Nextcloud-Nutzern teilen und gemeinsam bearbeiten.</description>
+    <version>0.1.0</version>
+    <license>agpl</license>
+    <author>fillivanilli</author>
+    <namespace>Mud</namespace>
+    <dependencies>
+        <nextcloud min-version="28" max-version="35"/>
+        <php min-version="8.1"/>
+    </dependencies>
+</info>
